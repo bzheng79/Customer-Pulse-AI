@@ -1,0 +1,66 @@
+# Customer Pulse AI - Docker Setup Guide
+
+## Quick Start
+
+```bash
+# Build and start all containers
+docker-compose up --build
+
+# Or run in background
+docker-compose up -d --build
+```
+
+## Access the Application
+
+- **Frontend**: http://localhost:80
+- **Backend API**: http://localhost:8000
+- **API Docs**: http://localhost:8000/docs
+
+## Commands
+
+```bash
+# Start containers
+docker-compose up
+
+# Stop containers
+docker-compose down
+
+# View logs
+docker-compose logs -f
+
+# Rebuild containers
+docker-compose rebuild
+```
+
+## Environment Variables
+
+Create a `.env` file in the project root:
+
+```env
+# MiniMax API (optional - leave empty for mock mode)
+MINIMAX_API_KEY=your-api-key-here
+```
+
+## Architecture
+
+```
+┌─────────────┐     ┌─────────────┐
+│   Nginx     │────▶│   FastAPI   │
+│  (Port 80)  │     │ (Port 8000) │
+└─────────────┘     └─────────────┘
+                           │
+                           ▼
+                    ┌─────────────┐
+                    │   SQLite    │
+                    │  Database   │
+                    └─────────────┘
+```
+
+## Troubleshooting
+
+### Frontend can't connect to API
+- Make sure both containers are running: `docker-compose ps`
+- Check logs: `docker-compose logs frontend`
+
+### Database not persisting
+- The database file is mounted from `./customer_pulse.db` on host

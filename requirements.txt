@@ -1,0 +1,9 @@
+pydantic>=2.0
+python-dateutil
+streamlit>=1.30
+pandas
+fpdf2
+fastapi>=0.100
+uvicorn[standard]>=0.23
+python-multipart>=0.0.6
+openai

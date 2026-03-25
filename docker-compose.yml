@@ -1,0 +1,32 @@
+# Customer Pulse AI - Docker Compose
+# Usage: docker-compose up --build
+
+services:
+  # FastAPI Backend
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: customer-pulse-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./customer_pulse.db:/app/customer_pulse.db
+    environment:
+      - PYTHONUNBUFFERED=1
+      - USE_REAL_LLM=false
+      - MINIMAX_API_KEY=${MINIMAX_API_KEY:-}
+    restart: unless-stopped
+
+  # React Frontend (Nginx)
+  frontend:
+    build:
+      context: ./New UI
+      dockerfile: Dockerfile
+    container_name: customer-pulse-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - api
+    restart: unless-stopped

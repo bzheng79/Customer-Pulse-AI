@@ -1,0 +1,30 @@
+[
+  {
+    "message_id": "s1",
+    "channel": "acme-sales",
+    "timestamp": "2026-02-01T09:30:00",
+    "sender": "alice@acme.com",
+    "content_text": "Hey team, the Q1 contract is delayed again because of legal review. Anyone have an update?"
+  },
+  {
+    "message_id": "s2",
+    "channel": "beta-partners",
+    "timestamp": "2026-02-02T10:15:00",
+    "sender": "bob@beta.com",
+    "content_text": "Everything is going great! On track for next week demo."
+  },
+  {
+    "message_id": "s3",
+    "channel": "gamma-onboarding",
+    "timestamp": "2026-02-06T08:45:00",
+    "sender": "gamma_pm",
+    "content_text": "URGENT: Integration is blocked by API rate limit. We need help ASAP."
+  },
+  {
+    "message_id": "s4",
+    "channel": "beta-partners",
+    "timestamp": "2026-02-02T10:15:00",
+    "sender": "bob@beta.com",
+    "content_text": "Everything is going great! On track for next week demo."
+  }
+]

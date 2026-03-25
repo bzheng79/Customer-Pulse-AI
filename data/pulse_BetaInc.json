@@ -1,0 +1,14 @@
+{
+  "client_id": "BetaInc",
+  "updated_at": "2026-03-08T21:20:46.284527",
+  "summary": "BetaInc client is expressing high satisfaction with project progress. Both the CEO and team member confirm everything is on track for a demo scheduled for next week. Communication is very positive with no concerns raised.",
+  "risks": [],
+  "action_items": [],
+  "sentiment_score": 1.0,
+  "internal_notes": "",
+  "source_stats": {
+    "slack": 2,
+    "gmail": 1,
+    "zoom": 0
+  }
+}

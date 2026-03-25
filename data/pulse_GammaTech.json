@@ -1,0 +1,33 @@
+{
+  "client_id": "GammaTech",
+  "updated_at": "2026-03-08T21:20:59.316827",
+  "summary": "GammaTech is frustrated about a delay and their integration is currently blocked due to API rate limits, requiring urgent assistance. The client expressed disappointment during a Zoom call and the team has escalated via Slack requesting immediate help.",
+  "risks": [
+    "Integration completely blocked by API rate limit",
+    "Client disappointment may lead to escalation or churn",
+    "Project delays impacting GammaTech's business operations"
+  ],
+  "action_items": [
+    {
+      "id": "a1",
+      "task": "Investigate and resolve API rate limit issue blocking GammaTech's integration",
+      "owner": "Technical Support/Engineering",
+      "due_date": null,
+      "status": "open"
+    },
+    {
+      "id": "a2",
+      "task": "Follow up with GammaTech on the delay concern and provide timeline update",
+      "owner": "Customer Success Manager",
+      "due_date": null,
+      "status": "open"
+    }
+  ],
+  "sentiment_score": 0.25,
+  "internal_notes": "",
+  "source_stats": {
+    "slack": 1,
+    "gmail": 0,
+    "zoom": 1
+  }
+}

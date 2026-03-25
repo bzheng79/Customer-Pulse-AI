@@ -1,0 +1,41 @@
+{
+  "client_id": "AcmeCorp",
+  "updated_at": "2026-03-08T21:20:35.039806",
+  "summary": "AcmeCorp is experiencing a budget cut and wants to push the delivery timeline to March. The Q1 contract is currently delayed due to pending legal review of NDA changes that need to be signed before proceeding.",
+  "risks": [
+    "Budget cut may affect project scope or deliverables",
+    "Delivery push to March impacts Q1 planning timeline",
+    "Contract delay due to legal review creates uncertainty",
+    "NDA changes require review before signing"
+  ],
+  "action_items": [
+    {
+      "id": "a1",
+      "task": "Review NDA changes sent by legal@acme.com",
+      "owner": "Account Manager",
+      "due_date": null,
+      "status": "open"
+    },
+    {
+      "id": "a2",
+      "task": "Follow up with AcmeCorp on legal review status for Q1 contract",
+      "owner": "Account Manager",
+      "due_date": null,
+      "status": "open"
+    },
+    {
+      "id": "a3",
+      "task": "Discuss and confirm revised delivery timeline to March with client",
+      "owner": "Project Manager",
+      "due_date": null,
+      "status": "open"
+    }
+  ],
+  "sentiment_score": 0.5,
+  "internal_notes": "",
+  "source_stats": {
+    "slack": 1,
+    "gmail": 1,
+    "zoom": 1
+  }
+}
